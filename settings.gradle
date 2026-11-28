@@ -1,0 +1,2 @@
+rootProject.name = "AutoWhatsAppSender"
+include ':app'
